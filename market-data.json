@@ -1,9 +1,9 @@
 {
   "source": "腾讯财经",
   "source_url": "https://stockapp.finance.qq.com/",
-  "generated_at": "2026-12-03T08:56:05.072Z",
-  "market_time": "2026-12-03T16:14:27+08:00",
-  "total_records": 5583,
+  "generated_at": "2026-12-04T15:51:06.398Z",
+  "market_time": "2026-12-04T16:14:27+08:00",
+  "total_records": 5582,
   "formula": "(上涨家数-下跌家数)/下跌家数",
   "markets": [
     {
@@ -13,10 +13,10 @@
       "code": "SSE",
       "desc": "沪市主板（不含科创板）",
       "total": 1700,
-      "up": 1139,
-      "down": 490,
-      "flat": 71,
-      "temperature": 1.3244897959183672
+      "up": 191,
+      "down": 1502,
+      "flat": 7,
+      "temperature": -0.8728362183754993
     },
     {
       "key": "star",
@@ -24,11 +24,11 @@
       "short": "科创",
       "code": "STAR",
       "desc": "科创板个股涨跌广度",
-      "total": 620,
-      "up": 395,
-      "down": 217,
-      "flat": 8,
-      "temperature": 0.8202764976958525
+      "total": 619,
+      "up": 41,
+      "down": 575,
+      "flat": 3,
+      "temperature": -0.928695652173913
     },
     {
       "key": "chinext",
@@ -37,10 +37,10 @@
       "code": "CHINEXT",
       "desc": "创业板个股涨跌广度",
       "total": 1411,
-      "up": 877,
-      "down": 513,
-      "flat": 21,
-      "temperature": 0.7095516569200779
+      "up": 72,
+      "down": 1335,
+      "flat": 4,
+      "temperature": -0.946067415730337
     }
   ]
 }
